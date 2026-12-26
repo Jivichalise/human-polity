@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-labelledby="title desc">
+  <title id="title">THP monogram</title>
+  <desc id="desc">The Human Polity monogram in classical navy serif lettering with an antique-gold arc and column motif.</desc>
+  <text x="180" y="151" text-anchor="middle" fill="#172D3D" font-family="Libre Baskerville, Georgia, serif" font-size="158" font-weight="700" letter-spacing="-15">THP</text>
+  <path d="M48 105 Q180 12 312 105" fill="none" stroke="#B49A70" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#B49A70">
+    <path d="M151 151h58v8h-58z"/>
+    <path d="M157 159h46v12h-46z"/>
+    <path d="M161 171h7v31h-7zM176.5 171h7v31h-7zM192 171h7v31h-7z"/>
+    <path d="M154 202h52v8h-52z"/>
+  </g>
+</svg>
