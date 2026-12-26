@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" role="img" aria-labelledby="title desc">
+  <title id="title">The Human Polity — THP</title>
+  <desc id="desc">An academic THP monogram with a classical column, gold arc, institutional wordmark and Ideas, Analysis, Dialogue tagline.</desc>
+  <defs>
+    <style>
+      .serif{font-family:'Libre Baskerville',Georgia,'Times New Roman',serif}
+      .navy{fill:#172D3D}.gold{fill:#B49A70}.ivory{fill:#F3EFE5}
+    </style>
+  </defs>
+  <!-- Primary mark is designed for the site's warm ivory background. -->
+  <g class="navy">
+    <text class="serif" x="500" y="330" text-anchor="middle" font-size="270" font-weight="700" letter-spacing="-27">THP</text>
+  </g>
+  <!-- Gold horizon arc -->
+  <path d="M205 275 Q500 95 795 275" fill="none" stroke="#B49A70" stroke-width="9" stroke-linecap="round"/>
+  <!-- Classical column integrated into the H -->
+  <g fill="#B49A70">
+    <path d="M455 345h90v13h-90z"/>
+    <path d="M465 358h70v18h-70z"/>
+    <path d="M472 376h11v105h-11zM494.5 376h11v105h-11zM517 376h11v105h-11z"/>
+    <path d="M458 481h84v12h-84z"/>
+  </g>
+  <text class="serif navy" x="500" y="570" text-anchor="middle" font-size="47" letter-spacing="10">THE HUMAN POLITY</text>
+  <path d="M170 620H405M595 620H830" stroke="#B49A70" stroke-width="3"/>
+  <g transform="translate(500 620)" fill="none" stroke="#B49A70" stroke-width="3">
+    <circle r="23"/><ellipse rx="10" ry="23"/><path d="M-21 0h42M-17-13h34M-17 13h34"/>
+  </g>
+  <text class="serif" x="500" y="682" text-anchor="middle" font-size="28" font-style="italic" fill="#687C83" letter-spacing="2">Ideas  •  Analysis  •  Dialogue</text>
+</svg>
